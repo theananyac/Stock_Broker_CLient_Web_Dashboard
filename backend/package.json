@@ -1,0 +1,12 @@
+{
+  "name": "stock-dashboard-backend",
+  "version": "1.0.0",
+  "description": "WebSocket backend for stock dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.13.0"
+  }
+}

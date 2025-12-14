@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stock Broker Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Login -->
+    <div class="card" id="loginBox">
+      <h2>📈 Stock Broker Login</h2>
+      <input type="email" id="email" placeholder="Enter your email" />
+      <button onclick="login()">Login</button>
+    </div>
+
+    <!-- Dashboard -->
+    <div class="card hidden" id="dashboard">
+      <h2>Welcome, <span id="userEmail"></span></h2>
+      <p class="status" id="status">🟢 Disconnected</p>
+      <h3>Select Stocks</h3>
+      <div class="stocks">
+        <label><input type="checkbox" value="GOOG" /> GOOG</label>
+        <label><input type="checkbox" value="TSLA" /> TSLA</label>
+        <label><input type="checkbox" value="AMZN" /> AMZN</label>
+        <label><input type="checkbox" value="META" /> META</label>
+        <label><input type="checkbox" value="NVDA" /> NVDA</label>
+      </div>
+      <div class="actions">
+        <button id="subscribeBtn">Subscribe</button>
+        <button id="unsubscribeBtn" class="danger" disabled>Unsubscribe</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Stock</th>
+            <th>Live Price ($)</th>
+          </tr>
+        </thead>
+        <tbody id="stockTable"></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
